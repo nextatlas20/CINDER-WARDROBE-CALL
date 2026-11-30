@@ -1,0 +1,19 @@
+{"cue_id":"QC-104","item_id":"corset","scanned_at":"2043-09-08T19:04Z","state":"READY","dresser":"Nia","scan_no":1}
+{"cue_id":"QC-104","item_id":"gloves","scanned_at":"2043-09-08T19:05Z","state":"REPAIR","dresser":"Omar","scan_no":2}
+{"cue_id":"QC-207","item_id":"cape","scanned_at":"2043-09-08T19:15Z","state":"READY","dresser":"Nia","scan_no":3}
+not-json
+{"cue_id":"QC-207","item_id":"mask","scanned_at":"2043-09-08T19:18Z","state":"REPAIR","dresser":"Omar","scan_no":4}
+{"cue_id":"QC-104","item_id":"gloves","scanned_at":"2043-09-08T19:05Z","state":"READY","dresser":"Omar","scan_no":2}
+{"cue_id":"QC-311","item_id":"boots","scanned_at":"2043-09-08T19:31Z","state":"READY","dresser":"Pia","scan_no":4}
+{"cue_id":"QC-311","item_id":"boots","scanned_at":"2043-09-08T19:31Z","state":"REPAIR","dresser":"Pia","scan_no":5}
+{"cue_id":"QC-207","item_id":"mask","scanned_at":"2043-09-08T19:20Z","state":"READY","dresser":"Omar","scan_no":6}
+{"cue_id":"QC-418","item_id":"jacket","scanned_at":"2043-09-08T19:59Z","state":"READY","dresser":"Nia","scan_no":7}
+{"cue_id":"QC-418","item_id":"hat","scanned_at":"2043-09-08T20:03Z","state":"READY","dresser":"Pia","scan_no":8}
+{"cue_id":"QC-522","item_id":"dress","scanned_at":"2043-09-08T20:10Z","state":"READY","dresser":"Omar","scan_no":9}
+{"cue_id":"QC-522","item_id":"brooch","scanned_at":"2043-09-08T20:16Z","state":"READY","dresser":"Nia","scan_no":10}
+{"cue_id":"QC-999","item_id":"crown","scanned_at":"2043-09-08T19:00Z","state":"READY","dresser":"Nia","scan_no":11}
+{"cue_id":"QC-104","item_id":"shoes","scanned_at":"2043-09-08T19:02Z","state":"READY","dresser":"Nia","scan_no":12}
+{"cue_id":"QC-207","item_id":"cape","scanned_at":"2043-09-08T19:21Z","state":"READY","dresser":" Nia","scan_no":13}
+{"cue_id":"QC-418","item_id":"hat","scanned_at":"2043-09-08T20:00Z","state":"READY","dresser":"Pia","scan_no":true}
+{"cue_id":"QC-311","item_id":"boots","scanned_at":"2043-09-08 19:35Z","state":"READY","dresser":"Pia","scan_no":14}
+{"cue_id":"QC-104","item_id":"corset","scanned_at":"2043-09-08T19:06Z","state":"READY","dresser":"Nia","scan_no":15,"note":"rush"}
